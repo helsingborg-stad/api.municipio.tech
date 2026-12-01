@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ef0647a2c592c693ef60cffeb2ccf28c",
+    "content-hash": "26d2ece7fba4a43477d4f6e2d59672f9",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.409.1",
+            "version": "3.410.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "ddc528aa4c2d82a41eeaac106fa15291aa2a1666"
+                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/ddc528aa4c2d82a41eeaac106fa15291aa2a1666",
-                "reference": "ddc528aa4c2d82a41eeaac106fa15291aa2a1666",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/ce81f471ccab17772531048c4531c3a8ab2e196b",
+                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.409.1"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.410.0"
             },
-            "time": "2026-11-30T06:18:38+00:00",
-            "published-time": "2026-11-30T06:26:48+00:00"
+            "time": "2026-12-01T02:21:37+00:00",
+            "published-time": "2026-12-01T02:29:27+00:00"
         },
         {
             "name": "brick/math",
@@ -2352,16 +2352,16 @@
         },
         {
             "name": "helsingborg-stad/api-sponsor-manager",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-sponsor-manager.git",
-                "reference": "c75f097af139e4ce683c650f66c0d5dce06c8575"
+                "reference": "254e9bbde15b9894f36091c16935b1abcf92a688"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/api-sponsor-manager/releases/download/%prettyVersion%/api-sponsor-manager-%prettyVersion%.zip",
-                "reference": "c75f097af139e4ce683c650f66c0d5dce06c8575"
+                "reference": "254e9bbde15b9894f36091c16935b1abcf92a688"
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": "^1.0",
@@ -2399,10 +2399,10 @@
             "description": "Manages looking for sponsor listnings.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-sponsor-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-sponsor-manager/tree/1.1.0"
+                "source": "https://github.com/helsingborg-stad/api-sponsor-manager/tree/1.1.1"
             },
-            "time": "2026-11-19T14:56:03+00:00",
-            "published-time": "2026-11-19T14:56:48+00:00"
+            "time": "2026-11-30T15:33:13+00:00",
+            "published-time": "2026-11-30T15:34:03+00:00"
         },
         {
             "name": "helsingborg-stad/api-volunteer-manager",
@@ -6312,12 +6312,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/advanced-custom-fields-table-field.git",
-                "reference": "1807a23c4baca0c147529b23f8a4223633369be2"
+                "reference": "2bc9f91107e735c80c8948008cb2a5e7fac18dc4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/advanced-custom-fields-table-field/zipball/1807a23c4baca0c147529b23f8a4223633369be2",
-                "reference": "1807a23c4baca0c147529b23f8a4223633369be2",
+                "url": "https://api.github.com/repos/helsingborg-stad/advanced-custom-fields-table-field/zipball/2bc9f91107e735c80c8948008cb2a5e7fac18dc4",
+                "reference": "2bc9f91107e735c80c8948008cb2a5e7fac18dc4",
                 "shasum": ""
             },
             "default-branch": true,
@@ -6336,8 +6336,8 @@
             "support": {
                 "source": "https://github.com/helsingborg-stad/advanced-custom-fields-table-field/tree/master"
             },
-            "time": "2023-10-18T14:34:10+00:00",
-            "published-time": "2025-08-19T16:12:08+00:00"
+            "time": "2026-11-30T14:45:20+00:00",
+            "published-time": "2026-11-30T14:45:26+00:00"
         },
         {
             "name": "justinrainbow/json-schema",
