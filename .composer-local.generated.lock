@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dbab7474ea052962e9debefeac78233a",
+    "content-hash": "f91cce7fe2e5297f07adf8ffc8657380",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -2279,16 +2279,16 @@
         },
         {
             "name": "helsingborg-stad/api-internal-events-manager",
-            "version": "0.1.4",
+            "version": "0.1.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-internal-events-manager.git",
-                "reference": "e3cadf8d341603d15b761813c0aae49bb311ff82"
+                "reference": "8399ec51793b34f5fb8ca949ab42da4f149f2a7c"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/api-internal-events-manager/releases/download/%prettyVersion%/api-internal-events-manager-%prettyVersion%.zip",
-                "reference": "e3cadf8d341603d15b761813c0aae49bb311ff82"
+                "reference": "8399ec51793b34f5fb8ca949ab42da4f149f2a7c"
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
@@ -2323,10 +2323,10 @@
             "description": "Creates an api for internal offerings such as courses, workshops and bookable activities for schools.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-internal-events-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/0.1.4"
+                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/0.1.5"
             },
-            "time": "2026-12-02T06:39:43+00:00",
-            "published-time": "2026-12-02T06:40:13+00:00"
+            "time": "2026-12-02T09:36:16+00:00",
+            "published-time": "2026-12-02T09:36:46+00:00"
         },
         {
             "name": "helsingborg-stad/api-schools-manager",
