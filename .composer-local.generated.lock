@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "26d2ece7fba4a43477d4f6e2d59672f9",
+    "content-hash": "dbab7474ea052962e9debefeac78233a",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.410.0",
+            "version": "3.411.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b"
+                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/ce81f471ccab17772531048c4531c3a8ab2e196b",
-                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/7da2589f6e396740dd6528110f8bced4e6db4707",
+                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.410.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.0"
             },
-            "time": "2026-12-01T02:21:37+00:00",
-            "published-time": "2026-12-01T02:29:27+00:00"
+            "time": "2026-12-01T15:20:45+00:00",
+            "published-time": "2026-12-01T15:28:07+00:00"
         },
         {
             "name": "brick/math",
@@ -1371,16 +1371,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.0",
+            "version": "8.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8"
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ba6574fd975ab16f87dc356729a36777c03851e8",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
                 "shasum": ""
             },
             "require": {
@@ -1478,7 +1478,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
             },
             "funding": [
                 {
@@ -1494,8 +1494,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:48:13+00:00",
-            "published-time": "2026-11-22T16:50:37+00:00"
+            "time": "2026-12-01T23:28:28+00:00",
+            "published-time": "2026-12-01T23:29:44+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -2276,6 +2276,57 @@
             },
             "time": "2026-04-23T07:04:05+00:00",
             "published-time": "2026-04-23T07:04:10+00:00"
+        },
+        {
+            "name": "helsingborg-stad/api-internal-events-manager",
+            "version": "0.1.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/helsingborg-stad/api-internal-events-manager.git",
+                "reference": "e3cadf8d341603d15b761813c0aae49bb311ff82"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://github.com/helsingborg-stad/api-internal-events-manager/releases/download/%prettyVersion%/api-internal-events-manager-%prettyVersion%.zip",
+                "reference": "e3cadf8d341603d15b761813c0aae49bb311ff82"
+            },
+            "require": {
+                "helsingborg-stad/acf-export-manager": ">=1.0.0",
+                "helsingborg-stad/wpservice": "^2.0",
+                "php": ">=8.1"
+            },
+            "require-dev": {
+                "brainmaestro/composer-git-hooks": "^2.8",
+                "codedungeon/phpunit-result-printer": "^0.32.0",
+                "php-stubs/wordpress-stubs": "dev-master",
+                "phpunit/phpunit": "^9.6",
+                "squizlabs/php_codesniffer": "^3.7",
+                "wp-coding-standards/wpcs": "^3.0"
+            },
+            "type": "wordpress-plugin",
+            "extra": {
+                "hooks": {
+                    "commit-msg": [
+                        "./bin/commit-msg.sh $1"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "InternalEventsManager\\": "source/php/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Creates an api for internal offerings such as courses, workshops and bookable activities for schools.",
+            "support": {
+                "issues": "https://github.com/helsingborg-stad/api-internal-events-manager/issues",
+                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/0.1.4"
+            },
+            "time": "2026-12-02T06:39:43+00:00",
+            "published-time": "2026-12-02T06:40:13+00:00"
         },
         {
             "name": "helsingborg-stad/api-schools-manager",
@@ -4024,16 +4075,16 @@
         },
         {
             "name": "helsingborg-stad/modularity-timeline",
-            "version": "5.0.8",
+            "version": "5.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-timeline.git",
-                "reference": "73d5f615e05cdd4c33b3949509709a5592bf0e96"
+                "reference": "c7f65ceb62ab4e08542cafcf19b000356eaf57f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-timeline/zipball/73d5f615e05cdd4c33b3949509709a5592bf0e96",
-                "reference": "73d5f615e05cdd4c33b3949509709a5592bf0e96",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-timeline/zipball/c7f65ceb62ab4e08542cafcf19b000356eaf57f5",
+                "reference": "c7f65ceb62ab4e08542cafcf19b000356eaf57f5",
                 "shasum": ""
             },
             "require": {
@@ -4076,10 +4127,10 @@
             "description": "A module to display a timeline.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-timeline/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-timeline/tree/5.0.8"
+                "source": "https://github.com/helsingborg-stad/modularity-timeline/tree/5.1.0"
             },
-            "time": "2026-09-28T11:54:32+00:00",
-            "published-time": "2026-09-28T11:54:36+00:00"
+            "time": "2026-11-27T15:01:06+00:00",
+            "published-time": "2026-11-27T15:01:11+00:00"
         },
         {
             "name": "helsingborg-stad/multi-network-urls",
@@ -4153,16 +4204,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "7.93.0",
+            "version": "7.98.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "1f982f167c9ae9dea01b569d3bbb542e9fd96f24"
+                "reference": "271ead00a938bd3be14e2f1c7e21c331c4f4ab5e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/1f982f167c9ae9dea01b569d3bbb542e9fd96f24",
-                "reference": "1f982f167c9ae9dea01b569d3bbb542e9fd96f24",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/271ead00a938bd3be14e2f1c7e21c331c4f4ab5e",
+                "reference": "271ead00a938bd3be14e2f1c7e21c331c4f4ab5e",
                 "shasum": ""
             },
             "require": {
@@ -4254,10 +4305,10 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.93.0"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.98.2"
             },
-            "time": "2026-11-27T11:13:11+00:00",
-            "published-time": "2026-11-27T11:13:28+00:00"
+            "time": "2026-12-01T12:40:05+00:00",
+            "published-time": "2026-12-01T12:40:24+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-blank",
@@ -5003,45 +5054,6 @@
             "published-time": "2026-02-23T15:05:45+00:00"
         },
         {
-            "name": "helsingborg-stad/wpmu-allow-sentry-agent",
-            "version": "0.1.2",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/helsingborg-stad/wpmu-allow-sentry-agent.git",
-                "reference": "718c6bd15e2929372ebef8472b325aa3a20027b3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-allow-sentry-agent/zipball/718c6bd15e2929372ebef8472b325aa3a20027b3",
-                "reference": "718c6bd15e2929372ebef8472b325aa3a20027b3",
-                "shasum": ""
-            },
-            "require": {
-                "composer/installers": "^2.3",
-                "php": ">=7.4",
-                "sentry/sentry": "^4.34"
-            },
-            "type": "wordpress-muplugin",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Thor Brink",
-                    "email": "thor.brink@helsingborg.se"
-                }
-            ],
-            "description": "Allow connecting to a local Sentry agent.",
-            "homepage": "https://github.com/helsingborg-stad/wpmu-allow-sentry-agent",
-            "support": {
-                "issues": "https://github.com/helsingborg-stad/wpmu-allow-sentry-agent/issues",
-                "source": "https://github.com/helsingborg-stad/wpmu-allow-sentry-agent/tree/0.1.2"
-            },
-            "time": "2026-10-15T05:37:17+00:00",
-            "published-time": "2026-10-15T05:37:21+00:00"
-        },
-        {
             "name": "helsingborg-stad/wpmu-correct-file-paths",
             "version": "1.2.2",
             "source": {
@@ -5078,6 +5090,51 @@
             },
             "time": "2026-01-23T12:20:35+00:00",
             "published-time": "2026-01-23T12:20:38+00:00"
+        },
+        {
+            "name": "helsingborg-stad/wpmu-disable-media-delete",
+            "version": "0.2.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/helsingborg-stad/wpmu-disable-media-delete.git",
+                "reference": "5aa19d057359d4ccfc6112d161e158b365a83f91"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-disable-media-delete/zipball/5aa19d057359d4ccfc6112d161e158b365a83f91",
+                "reference": "5aa19d057359d4ccfc6112d161e158b365a83f91",
+                "shasum": ""
+            },
+            "require": {
+                "helsingborg-stad/wpservice": "^2.0"
+            },
+            "require-dev": {
+                "carthage-software/mago": "^1.6",
+                "phpunit/phpunit": "^11.5"
+            },
+            "type": "wordpress-muplugin",
+            "autoload": {
+                "psr-4": {
+                    "WpmuDisableMediaDelete\\": "source/php/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Thor Brink @ Helsingborg Stad",
+                    "email": "thor.brink@helsingborg.se"
+                }
+            ],
+            "description": "Disable media delete by config. Typically useful in staging environments using same media files as production.",
+            "support": {
+                "issues": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/issues",
+                "source": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/tree/0.2.4"
+            },
+            "time": "2026-12-01T12:13:24+00:00",
+            "published-time": "2026-12-01T12:13:29+00:00"
         },
         {
             "name": "helsingborg-stad/wpmu-focus-point",
@@ -5367,16 +5424,16 @@
         },
         {
             "name": "helsingborg-stad/wpmu-security",
-            "version": "1.12.2",
+            "version": "1.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wpmu-security.git",
-                "reference": "12b5c1d589805810600edcc859b48f838be69463"
+                "reference": "3b6be42ebada6352c1bcbbba4b5977b269f5c0d0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-security/zipball/12b5c1d589805810600edcc859b48f838be69463",
-                "reference": "12b5c1d589805810600edcc859b48f838be69463",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-security/zipball/3b6be42ebada6352c1bcbbba4b5977b269f5c0d0",
+                "reference": "3b6be42ebada6352c1bcbbba4b5977b269f5c0d0",
                 "shasum": ""
             },
             "require": {
@@ -5413,10 +5470,10 @@
             "description": "A WordPress MU Plugin for security enhancements",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wpmu-security/issues",
-                "source": "https://github.com/helsingborg-stad/wpmu-security/tree/1.12.2"
+                "source": "https://github.com/helsingborg-stad/wpmu-security/tree/1.12.3"
             },
-            "time": "2026-11-20T13:15:30+00:00",
-            "published-time": "2026-11-20T13:15:34+00:00"
+            "time": "2026-12-01T09:11:41+00:00",
+            "published-time": "2026-12-01T09:11:47+00:00"
         },
         {
             "name": "helsingborg-stad/wpservice",
@@ -6178,67 +6235,6 @@
             },
             "time": "2022-04-14T13:47:10+00:00",
             "published-time": "2022-12-08T15:30:13+00:00"
-        },
-        {
-            "name": "jean85/pretty-package-versions",
-            "version": "2.1.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Jean85/pretty-package-versions.git",
-                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Jean85/pretty-package-versions/zipball/4d7aa5dab42e2a76d99559706022885de0e18e1a",
-                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a",
-                "shasum": ""
-            },
-            "require": {
-                "composer-runtime-api": "^2.1.0",
-                "php": "^7.4|^8.0"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.2",
-                "jean85/composer-provided-replaced-stub-package": "^1.0",
-                "phpstan/phpstan": "^2.0",
-                "phpunit/phpunit": "^7.5|^8.5|^9.6",
-                "rector/rector": "^2.0",
-                "vimeo/psalm": "^4.3 || ^5.0"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "1.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Jean85\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Alessandro Lai",
-                    "email": "alessandro.lai85@gmail.com"
-                }
-            ],
-            "description": "A library to get pretty versions strings of installed dependencies",
-            "keywords": [
-                "composer",
-                "package",
-                "release",
-                "versions"
-            ],
-            "support": {
-                "issues": "https://github.com/Jean85/pretty-package-versions/issues",
-                "source": "https://github.com/Jean85/pretty-package-versions/tree/2.1.1"
-            },
-            "time": "2025-03-19T14:43:43+00:00",
-            "published-time": "2025-03-19T14:50:06+00:00"
         },
         {
             "name": "jeradin/acf-dynamic-table-field",
@@ -8621,158 +8617,6 @@
             "published-time": "2026-09-20T15:20:25+00:00"
         },
         {
-            "name": "sentry/sentry",
-            "version": "4.38.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/getsentry/sentry-php.git",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/getsentry/sentry-php/zipball/9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
-                "shasum": ""
-            },
-            "require": {
-                "ext-curl": "*",
-                "ext-json": "*",
-                "ext-mbstring": "*",
-                "guzzlehttp/psr7": "^1.8.4|^2.1.1|^3.0.0",
-                "jean85/pretty-package-versions": "^1.5|^2.0.4",
-                "php": "^7.2|^8.0",
-                "psr/log": "^1.0|^2.0|^3.0",
-                "symfony/options-resolver": "^4.4.30|^5.0.11|^6.0|^7.0|^8.0"
-            },
-            "conflict": {
-                "raven/raven": "*"
-            },
-            "require-dev": {
-                "carthage-software/mago": "1.60.2",
-                "friendsofphp/php-cs-fixer": "^3.4",
-                "guzzlehttp/guzzle": "^7.0|^8.0",
-                "guzzlehttp/promises": "^2.0.3|^3.0.0",
-                "monolog/monolog": "^1.6|^2.0|^3.0",
-                "nyholm/psr7": "^1.8",
-                "open-telemetry/api": "^1.1",
-                "open-telemetry/context": "^1.1",
-                "open-telemetry/exporter-otlp": "^1.1",
-                "open-telemetry/gen-otlp-protobuf": "^1.2.1",
-                "open-telemetry/sdk": "^1.1",
-                "open-telemetry/sem-conv": "^1.27",
-                "phpstan/phpstan": "^2.2",
-                "phpunit/phpunit": "^8.5.52|^9.6.34",
-                "spiral/roadrunner-http": "^3.6",
-                "spiral/roadrunner-worker": "^3.6"
-            },
-            "suggest": {
-                "ext-excimer": "Enable Sentry profiling with the Excimer PHP extension.",
-                "monolog/monolog": "Allow sending log messages to Sentry by using the included Monolog handler."
-            },
-            "type": "library",
-            "autoload": {
-                "files": [
-                    "src/functions.php"
-                ],
-                "psr-4": {
-                    "Sentry\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Sentry",
-                    "email": "accounts@sentry.io"
-                }
-            ],
-            "description": "PHP SDK for Sentry (http://sentry.io)",
-            "homepage": "http://sentry.io",
-            "keywords": [
-                "crash-reporting",
-                "crash-reports",
-                "error-handler",
-                "error-monitoring",
-                "log",
-                "logging",
-                "profiling",
-                "sentry",
-                "tracing"
-            ],
-            "support": {
-                "issues": "https://github.com/getsentry/sentry-php/issues",
-                "source": "https://github.com/getsentry/sentry-php/tree/4.38.0"
-            },
-            "funding": [
-                {
-                    "url": "https://sentry.io/",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://sentry.io/pricing/",
-                    "type": "custom"
-                }
-            ],
-            "time": "2026-11-19T10:49:48+00:00",
-            "published-time": "2026-11-19T11:52:05+00:00"
-        },
-        {
-            "name": "sentry/sentry-agent",
-            "version": "1.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/getsentry/sentry-php-agent.git",
-                "reference": "244ca737e7ba5f3b381a57e9d6637b7d4040c545"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/getsentry/sentry-php-agent/zipball/244ca737e7ba5f3b381a57e9d6637b7d4040c545",
-                "reference": "244ca737e7ba5f3b381a57e9d6637b7d4040c545",
-                "shasum": ""
-            },
-            "require": {
-                "ext-json": "*",
-                "php": "^7.2|^8"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.70"
-            },
-            "bin": [
-                "bin/sentry-agent"
-            ],
-            "type": "library",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Sentry",
-                    "email": "accounts@sentry.io"
-                }
-            ],
-            "description": "Sentry Agent for PHP (https://sentry.io)",
-            "homepage": "https://sentry.io",
-            "support": {
-                "issues": "https://github.com/getsentry/sentry-php-agent/issues",
-                "source": "https://github.com/getsentry/sentry-php-agent/tree/1.0.0"
-            },
-            "funding": [
-                {
-                    "url": "https://sentry.io/",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://sentry.io/pricing/",
-                    "type": "custom"
-                }
-            ],
-            "time": "2026-06-10T09:41:48+00:00",
-            "published-time": "2026-06-10T09:45:00+00:00"
-        },
-        {
             "name": "symfony/deprecation-contracts",
             "version": "v3.8.1",
             "source": {
@@ -10162,15 +10006,15 @@
         },
         {
             "name": "wp-plugin/fakerpress",
-            "version": "0.10.2",
+            "version": "0.10.3",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/fakerpress/",
-                "reference": "tags/0.10.2"
+                "reference": "tags/0.10.3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/fakerpress.0.10.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/fakerpress.0.10.3.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -10189,8 +10033,8 @@
                 "issues": "https://wordpress.org/support/plugin/fakerpress",
                 "source": "https://plugins.svn.wordpress.org/fakerpress"
             },
-            "time": "2026-11-15T01:46:40+00:00",
-            "published-time": "2026-11-15T01:46:40+00:00"
+            "time": "2026-11-30T02:01:44+00:00",
+            "published-time": "2026-11-30T02:01:44+00:00"
         },
         {
             "name": "wp-plugin/litespeed-cache",
@@ -10513,15 +10357,15 @@
         },
         {
             "name": "wp-plugin/user-switching",
-            "version": "1.12.2",
+            "version": "1.12.3",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/user-switching/",
-                "reference": "tags/1.12.2"
+                "reference": "tags/1.12.3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/user-switching.1.12.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/user-switching.1.12.3.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -10540,8 +10384,8 @@
                 "issues": "https://wordpress.org/support/plugin/user-switching",
                 "source": "https://plugins.svn.wordpress.org/user-switching"
             },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
+            "time": "2026-11-28T00:46:54+00:00",
+            "published-time": "2026-11-28T00:46:54+00:00"
         },
         {
             "name": "wp-plugin/username-changer",
@@ -10762,38 +10606,6 @@
                 "changelog": "https://wordpress.org/plugins/wp-rest-api-log/#developers",
                 "issues": "https://wordpress.org/support/plugin/wp-rest-api-log",
                 "source": "https://plugins.svn.wordpress.org/wp-rest-api-log"
-            },
-            "time": "2026-09-29T13:03:58+00:00",
-            "published-time": "2026-09-29T13:03:58+00:00"
-        },
-        {
-            "name": "wp-plugin/wp-sentry-integration",
-            "version": "8.12.0",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/wp-sentry-integration/",
-                "reference": "tags/8.12.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-sentry-integration.8.12.0.zip"
-            },
-            "require": {
-                "composer/installers": "~1.0|~2.0"
-            },
-            "type": "wordpress-plugin",
-            "notification-url": "https://wp-packages.org/downloads",
-            "authors": [
-                {
-                    "name": "stayallive"
-                }
-            ],
-            "description": "A (unofficial) WordPress plugin to report PHP errors and Browser (JavaScript) errors to Sentry.",
-            "homepage": "https://github.com/stayallive/wp-sentry",
-            "support": {
-                "changelog": "https://wordpress.org/plugins/wp-sentry-integration/#developers",
-                "issues": "https://wordpress.org/support/plugin/wp-sentry-integration",
-                "source": "https://plugins.svn.wordpress.org/wp-sentry-integration"
             },
             "time": "2026-09-29T13:03:58+00:00",
             "published-time": "2026-09-29T13:03:58+00:00"
