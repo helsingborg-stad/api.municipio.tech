@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f91cce7fe2e5297f07adf8ffc8657380",
+    "content-hash": "b072d267d195e4d54e28b94ed4954a50",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.411.0",
+            "version": "3.411.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707"
+                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/7da2589f6e396740dd6528110f8bced4e6db4707",
-                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
+                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.1"
             },
-            "time": "2026-12-01T15:20:45+00:00",
-            "published-time": "2026-12-01T15:28:07+00:00"
+            "time": "2026-12-02T16:21:07+00:00",
+            "published-time": "2026-12-02T16:28:45+00:00"
         },
         {
             "name": "brick/math",
@@ -2100,16 +2100,16 @@
         },
         {
             "name": "helsingborg-stad/api-event-manager",
-            "version": "3.19.1",
+            "version": "3.19.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-event-manager.git",
-                "reference": "a8f0d2b2eaded0ad890e1f55852d973aae61cc56"
+                "reference": "d4b411dba95153ce84b4395d0e8dd1a95baaa758"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/api-event-manager/zipball/a8f0d2b2eaded0ad890e1f55852d973aae61cc56",
-                "reference": "a8f0d2b2eaded0ad890e1f55852d973aae61cc56",
+                "url": "https://api.github.com/repos/helsingborg-stad/api-event-manager/zipball/d4b411dba95153ce84b4395d0e8dd1a95baaa758",
+                "reference": "d4b411dba95153ce84b4395d0e8dd1a95baaa758",
                 "shasum": ""
             },
             "require": {
@@ -2166,10 +2166,10 @@
             "description": "Creates a api that may be used to manage events",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-event-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-event-manager/tree/3.19.1"
+                "source": "https://github.com/helsingborg-stad/api-event-manager/tree/3.19.2"
             },
-            "time": "2026-11-04T07:37:29+00:00",
-            "published-time": "2026-11-04T07:37:35+00:00"
+            "time": "2026-12-03T09:43:58+00:00",
+            "published-time": "2026-12-03T09:44:05+00:00"
         },
         {
             "name": "helsingborg-stad/api-event-manager-integration",
