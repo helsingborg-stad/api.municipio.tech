@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ecf4737520e1f784c7eab4c691c3b514",
+    "content-hash": "f3df8f33e264e32f21cdbbec86395444",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.412.0",
+            "version": "3.413.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "7c50a367dec51d78d3d82c0df232dc25fdf035ad"
+                "reference": "3591cb25c39d7092278e232a7c16fd195efdee5a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/7c50a367dec51d78d3d82c0df232dc25fdf035ad",
-                "reference": "7c50a367dec51d78d3d82c0df232dc25fdf035ad",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/3591cb25c39d7092278e232a7c16fd195efdee5a",
+                "reference": "3591cb25c39d7092278e232a7c16fd195efdee5a",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.412.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.413.2"
             },
-            "time": "2026-12-04T19:04:16+00:00",
-            "published-time": "2026-12-04T19:11:50+00:00"
+            "time": "2026-12-10T19:04:36+00:00",
+            "published-time": "2026-12-10T19:12:10+00:00"
         },
         {
             "name": "brick/math",
@@ -1371,16 +1371,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.4",
+            "version": "8.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "f2ac974d8335478af49fe4a1dc201e5a338b990d"
+                "reference": "a3ffebc7223679af42c81b7047ae660e854540cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f2ac974d8335478af49fe4a1dc201e5a338b990d",
-                "reference": "f2ac974d8335478af49fe4a1dc201e5a338b990d",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/a3ffebc7223679af42c81b7047ae660e854540cc",
+                "reference": "a3ffebc7223679af42c81b7047ae660e854540cc",
                 "shasum": ""
             },
             "require": {
@@ -1478,7 +1478,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.4"
+                "source": "https://github.com/guzzle/guzzle/tree/8.7.0"
             },
             "funding": [
                 {
@@ -1494,8 +1494,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-07T03:06:47+00:00",
-            "published-time": "2026-12-07T03:08:14+00:00"
+            "time": "2026-12-10T17:25:11+00:00",
+            "published-time": "2026-12-10T17:26:21+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -2279,16 +2279,16 @@
         },
         {
             "name": "helsingborg-stad/api-internal-events-manager",
-            "version": "0.1.5",
+            "version": "0.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-internal-events-manager.git",
-                "reference": "8399ec51793b34f5fb8ca949ab42da4f149f2a7c"
+                "reference": "c9a223a791d70c0f58428b096da20267b859fb85"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/api-internal-events-manager/releases/download/%prettyVersion%/api-internal-events-manager-%prettyVersion%.zip",
-                "reference": "8399ec51793b34f5fb8ca949ab42da4f149f2a7c"
+                "reference": "c9a223a791d70c0f58428b096da20267b859fb85"
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
@@ -2323,10 +2323,10 @@
             "description": "Creates an api for internal offerings such as courses, workshops and bookable activities for schools.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-internal-events-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/0.1.5"
+                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/0.2.0"
             },
-            "time": "2026-12-02T09:36:16+00:00",
-            "published-time": "2026-12-02T09:36:46+00:00"
+            "time": "2026-12-11T13:18:26+00:00",
+            "published-time": "2026-12-11T13:18:56+00:00"
         },
         {
             "name": "helsingborg-stad/api-schools-manager",
@@ -6651,16 +6651,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.12.0",
+            "version": "2.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b"
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/15e16663bd6f512352209d0e3a789c0a691c0d9b",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd",
                 "shasum": ""
             },
             "require": {
@@ -6713,10 +6713,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.12.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.13.0"
             },
-            "time": "2026-10-25T08:57:58+00:00",
-            "published-time": "2026-10-25T08:58:48+00:00"
+            "time": "2026-12-08T21:56:46+00:00",
+            "published-time": "2026-12-08T21:57:45+00:00"
         },
         {
             "name": "mtdowling/jmespath.php",
@@ -8690,16 +8690,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v7.4.25",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d"
+                "reference": "5c100e7e176fe077a8fe614751d86104a3c64da8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/c6adf2262feb9e08ba64632d2703987c24555e0d",
-                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/5c100e7e176fe077a8fe614751d86104a3c64da8",
+                "reference": "5c100e7e176fe077a8fe614751d86104a3c64da8",
                 "shasum": ""
             },
             "require": {
@@ -8736,7 +8736,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v7.4.25"
+                "source": "https://github.com/symfony/filesystem/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -8756,8 +8756,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T10:49:08+00:00",
-            "published-time": "2026-11-27T14:43:03+00:00"
+            "time": "2026-11-29T13:37:48+00:00",
+            "published-time": "2026-12-10T12:10:12+00:00"
         },
         {
             "name": "symfony/finder",
@@ -9407,16 +9407,16 @@
         },
         {
             "name": "symfony/process",
-            "version": "v7.4.24",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475"
+                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/e88ac51768062ad548bf2f900c52231e7e83e475",
-                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475",
+                "url": "https://api.github.com/repos/symfony/process/zipball/1896d3ad5212d058d68fde0b9b135ada6d327d33",
+                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33",
                 "shasum": ""
             },
             "require": {
@@ -9448,7 +9448,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v7.4.24"
+                "source": "https://github.com/symfony/process/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -9468,8 +9468,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T08:23:51+00:00",
-            "published-time": "2026-11-25T09:25:48+00:00"
+            "time": "2026-12-08T08:52:26+00:00",
+            "published-time": "2026-12-10T12:09:45+00:00"
         },
         {
             "name": "symfony/translation",
@@ -9656,16 +9656,16 @@
         },
         {
             "name": "symfony/var-dumper",
-            "version": "v7.4.24",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-dumper.git",
-                "reference": "04112d9b77043f1ffb2d70d78aaf09c067c80079"
+                "reference": "00202824a5ab9d2db841a6ead8b869f7692180b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/04112d9b77043f1ffb2d70d78aaf09c067c80079",
-                "reference": "04112d9b77043f1ffb2d70d78aaf09c067c80079",
+                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/00202824a5ab9d2db841a6ead8b869f7692180b5",
+                "reference": "00202824a5ab9d2db841a6ead8b869f7692180b5",
                 "shasum": ""
             },
             "require": {
@@ -9719,7 +9719,7 @@
                 "dump"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-dumper/tree/v7.4.24"
+                "source": "https://github.com/symfony/var-dumper/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -9739,8 +9739,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-12T10:19:45+00:00",
-            "published-time": "2026-11-25T09:25:05+00:00"
+            "time": "2026-11-28T15:55:11+00:00",
+            "published-time": "2026-12-10T12:10:32+00:00"
         },
         {
             "name": "voku/portable-ascii",

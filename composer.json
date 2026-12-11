@@ -21,7 +21,12 @@
       "johnpbloch/wordpress-core-installer": false
     },
     "optimize-autoloader": true,
-    "process-timeout": 21600
+    "process-timeout": 21600,
+    "policy": {
+      "advisories": {
+        "block": false
+      }
+    }
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
