@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "286c143515d0791b1af7291078c12b1c",
+    "content-hash": "e3f0ce73b80d5ace39883b856ea0adea",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -2095,16 +2095,16 @@
         },
         {
             "name": "helsingborg-stad/api-event-manager",
-            "version": "3.21.0",
+            "version": "3.21.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-event-manager.git",
-                "reference": "6c4799e5efe52150cdc322b02485067c03c958cc"
+                "reference": "3dae058b8de1c1af484e74e543a2e1722282f469"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/api-event-manager/zipball/6c4799e5efe52150cdc322b02485067c03c958cc",
-                "reference": "6c4799e5efe52150cdc322b02485067c03c958cc",
+                "url": "https://api.github.com/repos/helsingborg-stad/api-event-manager/zipball/3dae058b8de1c1af484e74e543a2e1722282f469",
+                "reference": "3dae058b8de1c1af484e74e543a2e1722282f469",
                 "shasum": ""
             },
             "require": {
@@ -2161,10 +2161,10 @@
             "description": "Creates a api that may be used to manage events",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-event-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-event-manager/tree/3.21.0"
+                "source": "https://github.com/helsingborg-stad/api-event-manager/tree/3.21.1"
             },
-            "time": "2026-12-15T06:48:59+00:00",
-            "published-time": "2026-12-15T06:49:05+00:00"
+            "time": "2026-12-15T07:13:00+00:00",
+            "published-time": "2026-12-15T07:13:06+00:00"
         },
         {
             "name": "helsingborg-stad/api-event-manager-integration",
