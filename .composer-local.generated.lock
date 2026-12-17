@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6f5b7b3c014c433d4770b2256a1dce8e",
+    "content-hash": "c98245496245a752a9c6d79432142a8f",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.415.0",
+            "version": "3.415.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4"
+                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4",
-                "reference": "cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/238ffa1d73839c50089a9615594dbdbcc0fd2d72",
+                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.1"
             },
-            "time": "2026-12-15T19:05:09+00:00",
-            "published-time": "2026-12-15T19:12:53+00:00"
+            "time": "2026-12-16T19:06:20+00:00",
+            "published-time": "2026-12-16T19:14:05+00:00"
         },
         {
             "name": "brick/math",
@@ -1366,16 +1366,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.8.0",
+            "version": "8.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e36dbec8b6ba03509000a76fbc4752a6a06feb19",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
                 "shasum": ""
             },
             "require": {
@@ -1473,7 +1473,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.8.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.8.1"
             },
             "funding": [
                 {
@@ -1489,8 +1489,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:26:41+00:00",
-            "published-time": "2026-12-15T23:27:11+00:00"
+            "time": "2026-12-17T00:46:46+00:00",
+            "published-time": "2026-12-17T00:48:01+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1579,16 +1579,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.6.2",
+            "version": "3.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48"
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/508025c8526a1b38b6a00e2323e574aeab168e48",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4",
                 "shasum": ""
             },
             "require": {
@@ -1680,7 +1680,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.6.2"
+                "source": "https://github.com/guzzle/psr7/tree/3.7.0"
             },
             "funding": [
                 {
@@ -1696,8 +1696,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:17:36+00:00",
-            "published-time": "2026-12-15T23:18:28+00:00"
+            "time": "2026-12-17T02:59:12+00:00",
+            "published-time": "2026-12-17T02:59:37+00:00"
         },
         {
             "name": "helsingborg-stad/acf-export-manager",
@@ -2275,16 +2275,16 @@
         },
         {
             "name": "helsingborg-stad/api-internal-events-manager",
-            "version": "2.0.0",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-internal-events-manager.git",
-                "reference": "bd2ad2136d8b1a4de85902a4105538e5987b1aad"
+                "reference": "d2a0601b195eb6fbd805b58a270a37554683f146"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/api-internal-events-manager/releases/download/%prettyVersion%/api-internal-events-manager-%prettyVersion%.zip",
-                "reference": "bd2ad2136d8b1a4de85902a4105538e5987b1aad"
+                "reference": "d2a0601b195eb6fbd805b58a270a37554683f146"
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
@@ -2319,10 +2319,10 @@
             "description": "Creates an api for internal offerings such as courses, workshops and bookable activities for schools.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-internal-events-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/2.0.0"
+                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/3.0.0"
             },
-            "time": "2026-12-16T09:47:16+00:00",
-            "published-time": "2026-12-16T09:47:48+00:00"
+            "time": "2026-12-17T14:50:51+00:00",
+            "published-time": "2026-12-17T14:51:23+00:00"
         },
         {
             "name": "helsingborg-stad/api-schools-manager",
@@ -4390,16 +4390,16 @@
         },
         {
             "name": "helsingborg-stad/psr-logger",
-            "version": "0.2.9",
+            "version": "0.2.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/psr-logger.git",
-                "reference": "7796b81afd3bdc77dd4bb5fffc7b4556e74d9445"
+                "reference": "05d918f2a6a68ae6ec4785cfed2c5be814fb43fe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/psr-logger/zipball/7796b81afd3bdc77dd4bb5fffc7b4556e74d9445",
-                "reference": "7796b81afd3bdc77dd4bb5fffc7b4556e74d9445",
+                "url": "https://api.github.com/repos/helsingborg-stad/psr-logger/zipball/05d918f2a6a68ae6ec4785cfed2c5be814fb43fe",
+                "reference": "05d918f2a6a68ae6ec4785cfed2c5be814fb43fe",
                 "shasum": ""
             },
             "require": {
@@ -4433,10 +4433,10 @@
             "description": "Implementation of PSR-3: Logger Interface.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/psr-logger/issues",
-                "source": "https://github.com/helsingborg-stad/psr-logger/tree/0.2.9"
+                "source": "https://github.com/helsingborg-stad/psr-logger/tree/0.2.10"
             },
-            "time": "2026-06-16T14:27:27+00:00",
-            "published-time": "2026-06-16T14:27:31+00:00"
+            "time": "2026-12-17T06:54:25+00:00",
+            "published-time": "2026-12-17T06:54:30+00:00"
         },
         {
             "name": "helsingborg-stad/redirection-extended",
@@ -5711,7 +5711,7 @@
         },
         {
             "name": "illuminate/bus",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/bus.git",
@@ -5762,11 +5762,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:00+00:00"
+            "published-time": "2026-12-16T15:02:46+00:00"
         },
         {
             "name": "illuminate/collections",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/collections.git",
@@ -5823,11 +5823,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-15T09:28:26+00:00",
-            "published-time": "2026-12-15T13:59:02+00:00"
+            "published-time": "2026-12-16T15:02:50+00:00"
         },
         {
             "name": "illuminate/conditionable",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/conditionable.git",
@@ -5870,11 +5870,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:06+00:00"
+            "published-time": "2026-12-16T15:02:53+00:00"
         },
         {
             "name": "illuminate/config",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/config.git",
@@ -5919,11 +5919,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:10+00:00"
+            "published-time": "2026-12-16T15:02:58+00:00"
         },
         {
             "name": "illuminate/container",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/container.git",
@@ -5982,11 +5982,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:15+00:00"
+            "published-time": "2026-12-16T15:03:03+00:00"
         },
         {
             "name": "illuminate/contracts",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/contracts.git",
@@ -6031,11 +6031,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:36:58+00:00",
-            "published-time": "2026-12-15T13:59:18+00:00"
+            "published-time": "2026-12-16T15:03:04+00:00"
         },
         {
             "name": "illuminate/events",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/events.git",
@@ -6088,11 +6088,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:28+00:00"
+            "published-time": "2026-12-16T15:03:15+00:00"
         },
         {
             "name": "illuminate/filesystem",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/filesystem.git",
@@ -6158,11 +6158,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:30+00:00"
+            "published-time": "2026-12-16T15:03:17+00:00"
         },
         {
             "name": "illuminate/macroable",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/macroable.git",
@@ -6205,11 +6205,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:43+00:00"
+            "published-time": "2026-12-16T15:03:29+00:00"
         },
         {
             "name": "illuminate/pipeline",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/pipeline.git",
@@ -6259,11 +6259,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:54+00:00"
+            "published-time": "2026-12-16T15:03:40+00:00"
         },
         {
             "name": "illuminate/reflection",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/reflection.git",
@@ -6311,11 +6311,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:38:21+00:00",
-            "published-time": "2026-12-15T13:59:58+00:00"
+            "published-time": "2026-12-16T15:03:44+00:00"
         },
         {
             "name": "illuminate/support",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/support.git",
@@ -6391,11 +6391,11 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T15:51:44+00:00",
-            "published-time": "2026-12-15T14:00:11+00:00"
+            "published-time": "2026-12-16T15:03:58+00:00"
         },
         {
             "name": "illuminate/view",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/view.git",
@@ -6448,7 +6448,7 @@
                 "source": "https://github.com/laravel/framework"
             },
             "time": "2026-12-14T18:30:14+00:00",
-            "published-time": "2026-12-15T14:00:22+00:00"
+            "published-time": "2026-12-16T15:04:11+00:00"
         },
         {
             "name": "jeradin/acf-dynamic-table-field",
@@ -6522,12 +6522,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/advanced-custom-fields-table-field.git",
-                "reference": "45e69e37c4bad6c3b54e7de7d13f420e836c41b7"
+                "reference": "a4c9792cb769df4501944fd197772dfdeac97e07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/advanced-custom-fields-table-field/zipball/45e69e37c4bad6c3b54e7de7d13f420e836c41b7",
-                "reference": "45e69e37c4bad6c3b54e7de7d13f420e836c41b7",
+                "url": "https://api.github.com/repos/helsingborg-stad/advanced-custom-fields-table-field/zipball/a4c9792cb769df4501944fd197772dfdeac97e07",
+                "reference": "a4c9792cb769df4501944fd197772dfdeac97e07",
                 "shasum": ""
             },
             "default-branch": true,
@@ -6546,8 +6546,8 @@
             "support": {
                 "source": "https://github.com/helsingborg-stad/advanced-custom-fields-table-field/tree/master"
             },
-            "time": "2026-12-14T12:30:34+00:00",
-            "published-time": "2026-12-14T12:30:38+00:00"
+            "time": "2026-12-17T10:49:36+00:00",
+            "published-time": "2026-12-17T10:49:40+00:00"
         },
         {
             "name": "justinrainbow/json-schema",
