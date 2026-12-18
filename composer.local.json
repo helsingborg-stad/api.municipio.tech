@@ -4,7 +4,7 @@
   "description": "Additions specific to api.municipio.tech",
   "require": {
     "helsingborg-stad/api-alarm-manager": "2.5.6",
-    "helsingborg-stad/api-event-manager": "3.21.2",
+    "helsingborg-stad/api-event-manager": "3.21.4",
     "helsingborg-stad/api-exhibition-manager": "0.6.0",
     "helsingborg-stad/api-schools-manager": "0.26.5",
     "helsingborg-stad/api-sponsor-manager": "2.0.0",
