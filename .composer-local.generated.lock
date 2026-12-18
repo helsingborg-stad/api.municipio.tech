@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1d9592ea7e460e5622d266c952910a7d",
+    "content-hash": "c11142e389db60a0e7e9168eea482467",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -2094,6 +2094,57 @@
             "published-time": "2026-12-15T06:56:09+00:00"
         },
         {
+            "name": "helsingborg-stad/api-education-events-manager",
+            "version": "4.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/helsingborg-stad/api-education-events-manager.git",
+                "reference": "f1d5b918a279543a8caf98aee92b800e75cc06b8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://github.com/helsingborg-stad/api-education-events-manager/releases/download/%prettyVersion%/api-education-events-manager-%prettyVersion%.zip",
+                "reference": "f1d5b918a279543a8caf98aee92b800e75cc06b8"
+            },
+            "require": {
+                "helsingborg-stad/acf-export-manager": ">=1.0.0",
+                "helsingborg-stad/wpservice": "^3.0",
+                "php": ">=8.2"
+            },
+            "require-dev": {
+                "brainmaestro/composer-git-hooks": "^2.8",
+                "codedungeon/phpunit-result-printer": "^0.32.0",
+                "php-stubs/wordpress-stubs": "dev-master",
+                "phpunit/phpunit": "^9.6",
+                "squizlabs/php_codesniffer": "^3.7",
+                "wp-coding-standards/wpcs": "^3.0"
+            },
+            "type": "wordpress-plugin",
+            "extra": {
+                "hooks": {
+                    "commit-msg": [
+                        "./bin/commit-msg.sh $1"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "EducationEventsManager\\": "source/php/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Creates an api for education offerings such as courses, workshops and bookable activities for schools.",
+            "support": {
+                "issues": "https://github.com/helsingborg-stad/api-education-events-manager/issues",
+                "source": "https://github.com/helsingborg-stad/api-education-events-manager/tree/4.0.2"
+            },
+            "time": "2026-12-18T08:27:25+00:00",
+            "published-time": "2026-12-18T08:34:39+00:00"
+        },
+        {
             "name": "helsingborg-stad/api-event-manager",
             "version": "3.21.4",
             "source": {
@@ -2272,57 +2323,6 @@
             },
             "time": "2026-12-15T06:54:43+00:00",
             "published-time": "2026-12-15T06:54:48+00:00"
-        },
-        {
-            "name": "helsingborg-stad/api-internal-events-manager",
-            "version": "3.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/helsingborg-stad/api-internal-events-manager.git",
-                "reference": "d2a0601b195eb6fbd805b58a270a37554683f146"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://github.com/helsingborg-stad/api-internal-events-manager/releases/download/%prettyVersion%/api-internal-events-manager-%prettyVersion%.zip",
-                "reference": "d2a0601b195eb6fbd805b58a270a37554683f146"
-            },
-            "require": {
-                "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/wpservice": "^3.0",
-                "php": ">=8.2"
-            },
-            "require-dev": {
-                "brainmaestro/composer-git-hooks": "^2.8",
-                "codedungeon/phpunit-result-printer": "^0.32.0",
-                "php-stubs/wordpress-stubs": "dev-master",
-                "phpunit/phpunit": "^9.6",
-                "squizlabs/php_codesniffer": "^3.7",
-                "wp-coding-standards/wpcs": "^3.0"
-            },
-            "type": "wordpress-plugin",
-            "extra": {
-                "hooks": {
-                    "commit-msg": [
-                        "./bin/commit-msg.sh $1"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "InternalEventsManager\\": "source/php/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "description": "Creates an api for internal offerings such as courses, workshops and bookable activities for schools.",
-            "support": {
-                "issues": "https://github.com/helsingborg-stad/api-internal-events-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-internal-events-manager/tree/3.0.0"
-            },
-            "time": "2026-12-17T14:50:51+00:00",
-            "published-time": "2026-12-17T14:51:23+00:00"
         },
         {
             "name": "helsingborg-stad/api-schools-manager",
