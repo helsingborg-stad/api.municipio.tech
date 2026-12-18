@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c11142e389db60a0e7e9168eea482467",
+    "content-hash": "c082eb384f3e6a683e72f23f087803f5",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -2390,16 +2390,16 @@
         },
         {
             "name": "helsingborg-stad/api-sponsor-manager",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-sponsor-manager.git",
-                "reference": "71b3ab570ee1f8eea6b2fc4b118c988d19e41115"
+                "reference": "97bdc4b19bead72aac4c48da52021adfde6826a4"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/api-sponsor-manager/releases/download/%prettyVersion%/api-sponsor-manager-%prettyVersion%.zip",
-                "reference": "71b3ab570ee1f8eea6b2fc4b118c988d19e41115"
+                "reference": "97bdc4b19bead72aac4c48da52021adfde6826a4"
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": "^1.0",
@@ -2438,10 +2438,10 @@
             "description": "Manages looking for sponsor listnings.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-sponsor-manager/issues",
-                "source": "https://github.com/helsingborg-stad/api-sponsor-manager/tree/2.0.0"
+                "source": "https://github.com/helsingborg-stad/api-sponsor-manager/tree/2.0.1"
             },
-            "time": "2026-12-15T06:48:59+00:00",
-            "published-time": "2026-12-15T06:49:34+00:00"
+            "time": "2026-12-18T10:19:51+00:00",
+            "published-time": "2026-12-18T10:21:02+00:00"
         },
         {
             "name": "helsingborg-stad/api-volunteer-manager",
